@@ -1,0 +1,14 @@
+theme: jekyll-theme-cayman
+title: apiwren API guides
+description: Python tutorials and runnable examples for the apiwren data APIs on RapidAPI. Amazon, eBay, Etsy, Shopify stores, Yahoo Finance and temp email.
+url: https://apiwren.github.io
+baseurl: /api-guides
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - examples/__pycache__
