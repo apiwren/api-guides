@@ -126,10 +126,15 @@ if __name__ == "__main__":
 python etsy_review_sentiment.py AbbyLimworkshop
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+AbbyLimworkshop: 28 recent reviews
+stars:     5*: 26  4*: 1  3*: 0  2*: 1  1*: 0
+sentiment: positive: 27  neutral: 0  negative: 1
+themes:    gift (6), quality (5), shipping (4), service (4), packaging (3)
+seller replied to 0 reviews
+  2* 2026-11-09: Is it beautiful? Yes! Is it practical? Absolutely not. I appreciate the work it took, and its pretty to look a
 ```
 
 The complete script is in [examples/etsy_review_sentiment.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_review_sentiment.py).

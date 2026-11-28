@@ -54,7 +54,7 @@ def get(path, **params):
 
 ## 3. Read the offers
 
-`/product-offers` takes `asin`, `country` and an optional `condition` and returns `total_offers` and `offers`. Each offer has `price`, `seller` (name, positive percent, ratings count), `is_sold_by_amazon`, `is_fulfilled_by_amazon`, `is_prime` and `is_pinned` (the Buy Box offer).
+`/product-offers` takes `asin`, `country` and an optional `condition` and returns the `offers` list. Each offer has `price`, `seller` (name, positive percent, ratings count), `is_sold_by_amazon`, `is_fulfilled_by_amazon`, `is_prime` and `is_pinned` (the Buy Box offer).
 
 ```python
 def offers(asin, country="US", condition="new"):
@@ -70,7 +70,7 @@ def main(asin, country="US"):
     data = offers(asin, country)
     rows = [o for o in data["offers"] if o["price"] is not None]
     rows.sort(key=lambda o: o["price"])
-    print(f"{asin} ({country}): {data['total_offers']} offers, showing {len(rows)} new")
+    print(f"{asin} ({country}): {len(rows)} new offers")
     for o in rows:
         s = o["seller"]
         tags = [t for t, on in (("AMAZON", o["is_sold_by_amazon"]), ("FBA", o["is_fulfilled_by_amazon"]),
@@ -84,19 +84,23 @@ def main(asin, country="US"):
 
 
 if __name__ == "__main__":
-    main(*(sys.argv[1:] or ["B088NRLMPV"]))
+    main(*(sys.argv[1:] or ["B07C4ZNYHP"]))
 ```
 
 ## 5. Run it
 
 ```bash
-python amazon_offers_monitor.py B088NRLMPV
+python amazon_offers_monitor.py B07C4ZNYHP
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+B07C4ZNYHP (US): 3 new offers
+     58.40 USD  GAMES R US (Serial # Recorde  90% of 9559         BUY BOX
+     64.99 USD  Click4Fun                     85% of 9328         FBA
+     69.90 USD  BEST SOURCE 365               100% of 18588       FBA
+lowest 58.40, highest 69.90, spread 11.50
 ```
 
 The complete script is in [examples/amazon_offers_monitor.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_offers_monitor.py).

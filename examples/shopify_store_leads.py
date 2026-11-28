@@ -53,7 +53,7 @@ def main(out="shopify_leads.csv"):
     print(f"saved {len(rows)} stores to {out}")
     for r in sorted(rows, key=lambda r: r["search_traffic"] or 0, reverse=True)[:8]:
         print(f"  {r['domain'][:30].ljust(30)} {str(r['search_traffic']).rjust(8)} visits  "
-              f"{r['revenue']}  {r['niche']}")
+              f"{r['revenue']}  {r['niche'] or '-'}")
     contacts = get("/contacts", **FILTERS, has_email="true")
     print(f"\ncontacts endpoint: {len(contacts['data'])} records, sample={contacts.get('sample', False)}")
     for c in contacts["data"][:3]:

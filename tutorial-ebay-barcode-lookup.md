@@ -97,10 +97,13 @@ if __name__ == "__main__":
 python ebay_barcode_lookup.py 9780735211292 9780593135204 045496596439
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+9780735211292: 513 listings  cheapest 6.12 (Pre-Owned)  median 11.94  Atomic Habits James Clear Hardcover Dust Jack
+9780593135204: 77 listings  cheapest 13.64 (Pre-Owned)  median 40.11  Project Hail Mary: A Novel
+045496596439: 466 listings  cheapest 25.98 (New (Other))  median 40.68  Animal Crossing: New Horizons - Nintendo Swit
+saved ebay_barcodes.csv
 ```
 
 The complete script is in [examples/ebay_barcode_lookup.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_barcode_lookup.py).

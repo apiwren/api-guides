@@ -55,8 +55,8 @@ def sign_up(address):
 
 def test_signup_sends_verification_code(inbox):
     sign_up(inbox)
-    msg = wait_for_message(inbox, r"verif|confirm|code")
-    print(f"\n{inbox} got {msg['subject']!r} from {msg['fromAddr']}, otp={msg['otp']}")
+    msg = wait_for_message(inbox, r"verif|code")
+    print(f"\n{inbox} got {msg['subject']!r}: otp={msg['otp']} link={msg['magicLink']}")
     assert msg["otp"] or msg["magicLink"], "email has no code or link"
     if msg["otp"]:
         assert re.fullmatch(r"\d{4,8}", msg["otp"])

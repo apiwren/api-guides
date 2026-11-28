@@ -80,6 +80,8 @@ def niche_apps(industry, country="US", pages=2):
 def main(industry):
     overall = {a["name"]: a["stores"] for a in get("/apps")["data"]}
     n, counts = niche_apps(industry)
+    if not n:
+        sys.exit(f"no stores for industry {industry!r}: copy the exact value from a store record")
     print(f"{industry}: apps found on {n} live US stores")
     print("app".ljust(44) + "niche share   stores on all Shopify")
     for app, c in counts.most_common(15):
@@ -87,19 +89,35 @@ def main(industry):
 
 
 if __name__ == "__main__":
-    main(" ".join(sys.argv[1:]) or "Beauty & Fitness")
+    main(" ".join(sys.argv[1:]) or "Business & Industrial")
 ```
 
 ## 5. Run it
 
 ```bash
-python shopify_app_usage.py "Beauty & Fitness"
+python shopify_app_usage.py "Business & Industrial"
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+Business & Industrial: apps found on 100 live US stores
+app                                         niche share   stores on all Shopify
+Google & YouTube                                   51%        740,269
+Facebook & Instagram                               27%        853,921
+Klaviyo: Email Marketing & SMS                     15%        287,563
+Judge.me Product Reviews App                       13%        388,835
+TikTok                                              9%        243,825
+Pinterest                                           7%        229,057
+Shopify Forms                                       5%        140,458
+Mailchimp Email SMS Marketing                       5%         86,533
+Powerful Contact Form Builder                       5%         22,256
+Termzy ‑ I Agree To Terms                           4%            502
+Omnisend Email Marketing & SMS                      4%         31,985
+PageFly ✦ AI Page Builder                           4%         60,263
+SA Request a Quote, Hide Price                      3%          2,129
+Hulk Bundles Quantity Breaks                        3%          1,197
+Globo Product Options, Variant                      3%         20,986
 ```
 
 The complete script is in [examples/shopify_app_usage.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_app_usage.py).

@@ -95,10 +95,16 @@ if __name__ == "__main__":
 python yahoo_portfolio_tracker.py
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+symbol    shares     price     value    day chg    profit
+AAPL          10    358.54     3,585        +30    +2,085 (+139%)
+MSFT           5    492.85     2,464        +15      +914 (+59%)
+NVDA          20    150.49     3,010        +24    +2,110 (+234%)
+KO            30     97.40     2,922         -6    +1,182 (+68%)
+VOO            4    669.79     2,679        +44    +1,039 (+63%)
+TOTAL                         14,661       +106    +7,331 (+100%)
 ```
 
 The complete script is in [examples/yahoo_portfolio_tracker.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_portfolio_tracker.py).

@@ -89,7 +89,7 @@ def main(out="shopify_leads.csv"):
     print(f"saved {len(rows)} stores to {out}")
     for r in sorted(rows, key=lambda r: r["search_traffic"] or 0, reverse=True)[:8]:
         print(f"  {r['domain'][:30].ljust(30)} {str(r['search_traffic']).rjust(8)} visits  "
-              f"{r['revenue']}  {r['niche']}")
+              f"{r['revenue']}  {r['niche'] or '-'}")
     contacts = get("/contacts", **FILTERS, has_email="true")
     print(f"\ncontacts endpoint: {len(contacts['data'])} records, sample={contacts.get('sample', False)}")
     for c in contacts["data"][:3]:
@@ -106,10 +106,23 @@ if __name__ == "__main__":
 python shopify_store_leads.py
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+saved 100 stores to shopify_leads.csv
+  walkerrose.com                     2915 visits  25k_100k  Womenswear
+  equineexchangestore.com            2866 visits  25k_100k  -
+  tons-shop.com                      2834 visits  25k_100k  -
+  commesi.com                        2802 visits  25k_100k  Womenswear
+  iibrunettes.com                    2773 visits  25k_100k  Womenswear
+  shopjzd.com                        2754 visits  25k_100k  -
+  shopfreshwater.com                 2714 visits  25k_100k  Hats, scarves & small accessories
+  rideequisafe.com                   2698 visits  25k_100k  -
+
+contacts endpoint: 3 records, sample=True
+  commesi.com: i***@commesi.com
+  sarahalexandra.com: e***@frenchandco.co, h***@sarahalexandra.com
+  equineexchangestore.com: o***@equineexchangestore.com
 ```
 
 The complete script is in [examples/shopify_store_leads.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_store_leads.py).

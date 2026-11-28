@@ -31,7 +31,7 @@ def get(path, **params):
 WATCHLIST = [
     ("B088NRLMPV", "US", 9.00),
     ("B0BSHF7WHW", "US", 199.00),
-    ("B07FZ8S74R", "GB", 40.00),
+    ("B07DC5PPFV", "GB", 6.00),
 ]
 
 

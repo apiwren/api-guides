@@ -61,7 +61,7 @@ def teardown(domain):
     s = get(f"/stores/{domain}")["data"]
     print(f"{s['store_name']} ({s['domain']})  status: {s['status']}")
     print(f"  niche:     {s['industry']} / {s['niche']}  country {s['country']}  since {s['created_at']}")
-    print(f"  theme:     {s['theme']} {s['theme_version'] or ''} ({s['theme_pricing']})")
+    print(f"  theme:     {s['theme']} {s['theme_version'] or ''} ({s['theme_pricing'] or 'pricing unknown'})")
     print(f"  revenue:   {s['revenue']}  search traffic {s['search_traffic']} ({s['search_traffic_month']})")
     print(f"  scores:    store {s['store_score']}  SEO {s['seo_score']}")
     print(f"  pixels:    {', '.join(s['ad_pixels'] or []) or 'none'}")
@@ -77,7 +77,7 @@ def teardown(domain):
 
 ```python
 if __name__ == "__main__":
-    for domain in sys.argv[1:] or ["arka.com", "gymshark.com"]:
+    for domain in sys.argv[1:] or ["arka.com", "walkerrose.com"]:
         teardown(domain)
         print()
 ```
@@ -85,13 +85,30 @@ if __name__ == "__main__":
 ## 5. Run it
 
 ```bash
-python shopify_store_teardown.py arka.com
+python shopify_store_teardown.py arka.com walkerrose.com
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+Arka (arka.com)  status: alive
+  niche:     Business & Industrial / Packaging & shipping supplies  country US  since 2022-10-23
+  theme:     Dawn 6.0.0 (free)
+  revenue:   100k_500k  search traffic 4251 (2026-11)
+  scores:    store 36  SEO 90
+  pixels:    facebook, tiktok, snapchat, google_ads, microsoft
+  apps (6): Facebook & Instagram, Google & YouTube, Klaviyo: Email Marketing & SMS, Pandectes GDPR Compliance, Snowball: Affiliate Marketing, TikTok
+  Shopify Plus signal: Multipass
+  SEO notes: Homepage has 13 links with query parameters (index bloat risk) (-5); Homepage has 23 third-party scripts (moderate performance risk) (-5)
+
+Walker Rose Boutique (walkerrose.com)  status: alive
+  niche:     Apparel & Accessories / Womenswear  country US  since 2023-05-07
+  theme:     Walker Rose 12.1.1 (pricing unknown)
+  revenue:   25k_100k  search traffic 2915 (2026-11)
+  scores:    store 41  SEO 97
+  pixels:    facebook
+  apps (8): Facebook & Instagram, Google & YouTube, GSC Instagram Feed, Instafeed, Instafeed ‑ Instagram Feed, Judge.me Product Reviews App, Klaviyo: Email Marketing & SMS, Notify! Back in Stock+Wishlist, Pop Convert ‑ Pop Ups, Banners
+  SEO notes: Homepage is missing 2 Open Graph tags (og_title, og_description) (-3)
 ```
 
 The complete script is in [examples/shopify_store_teardown.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_store_teardown.py).

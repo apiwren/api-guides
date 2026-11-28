@@ -54,19 +54,19 @@ def get(path, **params):
 
 ## 3. Create an address and wait for the code
 
-`/emails/generate` returns a new address. `/emails/inbox` lists its messages newest first, and each entry already has `otp` and `magicLink` fields. We poll every 5 seconds for up to 5 minutes.
+`/emails/generate` returns a new address. `/emails/inbox` lists its messages newest first, and each entry already has `otp` and `magicLink` fields. We poll every 5 seconds for up to 5 minutes and return every message that carries a code or link.
 
 ```python
 def new_address():
     return get("/emails/generate")["email"]
 
 
-def wait_for_code(address, timeout=300, every=5):
-    """Poll the inbox until a message with an OTP or magic link arrives."""
+def wait_for_codes(address, timeout=300, every=5):
+    """Poll the inbox until messages with an OTP or magic link arrive."""
     for _ in range(timeout // every):
-        for msg in get("/emails/inbox", email=address):
-            if msg["otp"] or msg["magicLink"]:
-                return msg
+        found = [m for m in get("/emails/inbox", email=address) if m["otp"] or m["magicLink"]]
+        if found:
+            return found
         time.sleep(every)
     raise TimeoutError(f"no code for {address} after {timeout}s")
 ```
@@ -80,13 +80,13 @@ if __name__ == "__main__":
     address = sys.argv[1] if sys.argv[1:] else new_address()
     print(f"inbox: {address}")
     print("send the verification email to it now (sign up with it in your app)...")
-    msg = wait_for_code(address)
-    print(f"from:    {msg['fromAddr']}")
-    print(f"subject: {msg['subject']}")
-    print(f"otp:     {msg['otp']}")
-    print(f"link:    {msg['magicLink']}")
-    full = get("/emails/message", id=msg["id"])
-    print(f"body:    {full['textBody'][:120]!r}")
+    messages = wait_for_codes(address)
+    for msg in messages:
+        print(f"\nsubject: {msg['subject']}")
+        print(f"otp:     {msg['otp']}")
+        print(f"link:    {msg['magicLink']}")
+    full = get("/emails/message", id=messages[-1]["id"])
+    print(f"\nfull text of the oldest one: {full['textBody'][:120]!r}")
 ```
 
 ## 5. Run it
@@ -95,11 +95,24 @@ if __name__ == "__main__":
 python spare_mailbox_otp.py
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+inbox: colin.ivanov58@lunaria.art
+send the verification email to it now (sign up with it in your app)...
+
+subject: Confirm your account
+otp:     None
+link:    https://example.com/verify?token=abc123
+
+subject: Verify your email
+otp:     482913
+link:    None
+
+full text of the oldest one: 'Your verification code is 482913\n\n'
 ```
+
+For this run we passed an address created earlier and sent it two test emails, one with a code and one with a link: `python spare_mailbox_otp.py colin.ivanov58@lunaria.art`.
 
 The complete script is in [examples/spare_mailbox_otp.py](https://github.com/apiwren/api-guides/blob/main/examples/spare_mailbox_otp.py).
 

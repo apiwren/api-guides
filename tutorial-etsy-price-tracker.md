@@ -114,10 +114,12 @@ if __name__ == "__main__":
 python etsy_price_tracker.py 1055314467
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+1055314467  $32.98 (was 43.97)  32513 favorites  1924 reviews  831 in stock
+    Beach Glass Coffee Mug with Real Sand | Coastal Iced Coffee Cup | Ocea
+    first run: baseline saved
 ```
 
 The first run saves a baseline. Run it again later, for example from cron, and each listing gets a line with what changed: a DROP or RISE with the old and new price, and the change in favorites, reviews and stock.

@@ -95,10 +95,22 @@ if __name__ == "__main__":
 python ebay_seller_analysis.py officialnoco
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+officialnoco  member since Apr-14-23  United States
+feedback 15,285  positive 99.9%  ratings: accurate description 5, shipping cost 5, shipping speed 5, communication 5
+50 active listings, 50 read, median price 71.96
+
+best sellers (units sold on the listing, price x units = gross):
+   5,686 sold     23.96  gross     136,237  NOCO GENIUS1 6V/12V 1A Smart Battery Charger, Tric
+   3,459 sold     79.96  gross     276,582  NOCO Boost Plus GB40 1000A 12V UltraSafe Portable 
+   1,612 sold     39.95  gross      64,399  NOCO GENIUS2D 12V 2A Onboard Battery Charger, Tric
+   1,512 sold     99.95  gross     151,124  NOCO GENIUS10 6V/12V 10A Smart Battery Charger, Tr
+   1,282 sold     39.96  gross      51,229  NOCO GENIUS2 6V/12V 2A Smart Battery Charger, Tric
+   1,278 sold    295.96  gross     378,237  NOCO Boost X GBX155 4250A 12V UltraSafe Portable L
+   1,267 sold    159.96  gross     202,669  NOCO Boost HD GB70 2000A 12V UltraSafe Portable Li
+   1,091 sold     55.96  gross      61,052  NOCO GENIUS5 6V/12V 5A Smart Battery Charger, Tric
 ```
 
 The complete script is in [examples/ebay_seller_analysis.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_seller_analysis.py).

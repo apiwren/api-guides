@@ -62,7 +62,7 @@ Each entry is an ASIN, a marketplace code and a target price. The ASIN is the 10
 WATCHLIST = [
     ("B088NRLMPV", "US", 9.00),
     ("B0BSHF7WHW", "US", 199.00),
-    ("B07FZ8S74R", "GB", 40.00),
+    ("B07DC5PPFV", "GB", 6.00),
 ]
 ```
 
@@ -109,10 +109,12 @@ if __name__ == "__main__":
 python amazon_price_drop_alert.py
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+B088NRLMPV      7.99 USD  TARGET 9.0 reached  Anker USB C to USB C Cable, 60W Fast Charging Cabl
+B0BSHF7WHW  unavailable (Currently unavailable.)  Apple 2023 MacBook Pro Laptop with Apple M2 Pro ch
+B07DC5PPFV      6.63 GBP  no alert  Anker USB C Charger Cable, 2-Pack 6 ft (1.8 m) USB
 ```
 
 The complete script is in [examples/amazon_price_drop_alert.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_price_drop_alert.py).

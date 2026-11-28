@@ -105,10 +105,18 @@ if __name__ == "__main__":
 python ebay_price_research.py nintendo switch oled
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+eBay price research: nintendo switch oled
+NEW: 1,100 listings on eBay, 44 sampled
+  price with shipping: low 125.38  25% 310.64  median 349.92  75% 384.42  high 413.71 USD
+  units sold across the sample: 541
+  top seller listing: 477 sold at 384.95  NEW Nintendo Switch OLED Splatoon 3 + Mario Rabbids ⭐ S
+USED: 4,300 listings on eBay, 45 sampled
+  price with shipping: low 124.99  25% 169.55  median 187.25  75% 209.57  high 265.36 USD
+  units sold across the sample: 301
+  top seller listing: 255 sold at 159.79  Nintendo - Switch OLED Handheld Console - 64GB Model: H
 ```
 
 These are asking prices of live listings. `quantity_sold` counts units sold on each listing, which shows which price points actually move.

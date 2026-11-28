@@ -44,7 +44,7 @@ def main(category, list_type="bestsellers"):
     print("\nwell ranked with the fewest ratings (easier to compete with):")
     for i in newcomers:
         print(f"  #{i['rank']:3}  {i['total_ratings']:7,} ratings  {i['rating']}*  "
-              f"{i['price']} {i['currency']}  {(i['title'] or '')[:55]}")
+              f"{i['price'] or 0:.2f} {i['currency']}  {(i['title'] or '')[:55]}")
     print("\nsubcategories to drill into: " + ", ".join(s["name"] for s in data["subcategories"][:8]))
 
 

@@ -32,28 +32,27 @@ def score(keyword):
     page = get("/search", query=keyword)["data"]
     items = [x for x in page["listings"] if not x["is_ad"]]
     prices = [x["price"] for x in items if x["price"]]
-    hot = [x for x in items if x["is_bestseller"] or x["badge"]]
-    shops = Counter(x["shop_name"] for x in items if x["shop_name"])
+    best = [x for x in items if x["is_bestseller"]]
+    badges = Counter(x["badge"] for x in items if x["badge"])
     return {
         "keyword": keyword,
         "results": page["total_results"],
         "organic": len(items),
-        "hot": len(hot),
-        "hot_share": len(hot) / max(len(items), 1),
+        "best": len(best),
+        "best_share": len(best) / max(len(items), 1),
+        "badge": badges.most_common(1)[0] if badges else ("-", 0),
         "median": median(prices) if prices else 0,
         "on_sale": sum(1 for x in items if x["discount_percent"]) / max(len(items), 1),
-        "top_shop": shops.most_common(1)[0] if shops else ("-", 0),
     }
 
 
 def main(keywords):
-    rows = sorted((score(k) for k in keywords), key=lambda r: r["hot_share"], reverse=True)
-    print("keyword".ljust(26) + "results".rjust(9) + "  hot  share   median  on sale  top shop")
+    rows = sorted((score(k) for k in keywords), key=lambda r: r["best_share"], reverse=True)
+    print("keyword".ljust(20) + "results".rjust(10) + "  organic  bestseller   median  on sale  top badge")
     for r in rows:
-        shop, n = r["top_shop"]
-        print(r["keyword"][:25].ljust(26) + f"{r['results']:9,}" + f"{r['hot']:5}"
-              + f"{r['hot_share']:7.0%}" + f"{r['median']:9.2f}" + f"{r['on_sale']:9.0%}  {shop} ({n})")
-    print("hot = organic listings marked Bestseller or with an Etsy badge such as Popular now")
+        badge, n = r["badge"]
+        print(r["keyword"][:19].ljust(20) + f"{r['results']:10,}" + f"{r['organic']:9}"
+              + f"{r['best']:6} ({r['best_share']:4.0%})" + f"{r['median']:9.2f}" + f"{r['on_sale']:9.0%}  {badge} ({n})")
 
 
 if __name__ == "__main__":

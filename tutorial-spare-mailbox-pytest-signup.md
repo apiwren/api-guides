@@ -96,8 +96,8 @@ The inbox entry already has `otp` and `magicLink`, so the assertions are short.
 ```python
 def test_signup_sends_verification_code(inbox):
     sign_up(inbox)
-    msg = wait_for_message(inbox, r"verif|confirm|code")
-    print(f"\n{inbox} got {msg['subject']!r} from {msg['fromAddr']}, otp={msg['otp']}")
+    msg = wait_for_message(inbox, r"verif|code")
+    print(f"\n{inbox} got {msg['subject']!r}: otp={msg['otp']} link={msg['magicLink']}")
     assert msg["otp"] or msg["magicLink"], "email has no code or link"
     if msg["otp"]:
         assert re.fullmatch(r"\d{4,8}", msg["otp"])
@@ -109,11 +109,24 @@ def test_signup_sends_verification_code(inbox):
 SIGNUP_URL=https://staging.example.com/api/signup pytest -s test_signup_email.py
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+============================= test session starts ==============================
+platform darwin -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/you/project
+collected 1 item
+
+test_signup_email.py 
+no SIGNUP_URL set: send a verification email to colin.ivanov58@lunaria.art by hand
+
+colin.ivanov58@lunaria.art got 'Verify your email': otp=482913 link=None
+.
+
+============================== 1 passed in 0.42s ===============================
 ```
+
+For this run there was no app to sign up to, so `SIGNUP_URL` was unset, `INBOX_ADDRESS` pointed at an address created earlier, and a verification email was sent to it by hand. Only the `rootdir` path is shortened in the output.
 
 The complete script is in [examples/test_signup_email.py](https://github.com/apiwren/api-guides/blob/main/examples/test_signup_email.py).
 

@@ -34,7 +34,7 @@ def main(asin, country="US"):
     data = offers(asin, country)
     rows = [o for o in data["offers"] if o["price"] is not None]
     rows.sort(key=lambda o: o["price"])
-    print(f"{asin} ({country}): {data['total_offers']} offers, showing {len(rows)} new")
+    print(f"{asin} ({country}): {len(rows)} new offers")
     for o in rows:
         s = o["seller"]
         tags = [t for t, on in (("AMAZON", o["is_sold_by_amazon"]), ("FBA", o["is_fulfilled_by_amazon"]),
@@ -48,4 +48,4 @@ def main(asin, country="US"):
 
 
 if __name__ == "__main__":
-    main(*(sys.argv[1:] or ["B088NRLMPV"]))
+    main(*(sys.argv[1:] or ["B07C4ZNYHP"]))

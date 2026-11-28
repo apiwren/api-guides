@@ -104,10 +104,20 @@ if __name__ == "__main__":
 python yahoo_dividend_screener.py
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+9 of 20 pass: yield at least 2.5%, payout at most 80%
+symbol   yield  payout     P/E    price  ex-dividend  name
+VZ      5.95%     72%    12.1    47.54  2026-10-09   Verizon Communications Inc.
+T       4.78%     59%    12.4    23.21  2026-10-09   AT&T Inc.
+PEP     4.09%     73%    18.2   144.60  2026-12-04   Pepsico, Inc.
+CVX     3.35%     52%    15.6   212.45  2026-11-18   Chevron Corporation
+MCD     2.73%     59%    22.4   282.62  2026-12-01   McDonald's Corporation
+IBM     2.72%     58%    21.2   248.08  2026-11-10   International Business Machi
+XOM     2.67%     42%    16.5   160.18  2026-11-16   ExxonMobil Holdings Corporat
+HD      2.57%     65%    25.1   362.15  2026-12-03   Home Depot, Inc. (The)
+PG      2.52%     65%    26.0   172.86  2026-10-23   Procter & Gamble Company (Th
 ```
 
 The complete script is in [examples/yahoo_dividend_screener.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_dividend_screener.py).

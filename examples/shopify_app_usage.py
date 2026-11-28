@@ -44,6 +44,8 @@ def niche_apps(industry, country="US", pages=2):
 def main(industry):
     overall = {a["name"]: a["stores"] for a in get("/apps")["data"]}
     n, counts = niche_apps(industry)
+    if not n:
+        sys.exit(f"no stores for industry {industry!r}: copy the exact value from a store record")
     print(f"{industry}: apps found on {n} live US stores")
     print("app".ljust(44) + "niche share   stores on all Shopify")
     for app, c in counts.most_common(15):
@@ -51,4 +53,4 @@ def main(industry):
 
 
 if __name__ == "__main__":
-    main(" ".join(sys.argv[1:]) or "Beauty & Fitness")
+    main(" ".join(sys.argv[1:]) or "Business & Industrial")

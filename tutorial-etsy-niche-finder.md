@@ -6,7 +6,7 @@ image: /assets/etsy-data-api.png
 
 # Find trending Etsy niches with Python
 
-In this tutorial you will build a niche finder for Etsy sellers. For each keyword it reads a full Etsy search page and reports how many results compete for it, how many listings Etsy marks as Bestseller or Popular now, the median price, how many are on sale and which shop shows up most. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 50 lines of Python.
+In this tutorial you will build a niche finder for Etsy sellers. For each keyword it reads a full Etsy search page and reports how many results compete for it, how many organic listings Etsy marks as Bestseller, the median price, how many are on sale and the most common Etsy badge. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 50 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 
@@ -63,33 +63,32 @@ def score(keyword):
     page = get("/search", query=keyword)["data"]
     items = [x for x in page["listings"] if not x["is_ad"]]
     prices = [x["price"] for x in items if x["price"]]
-    hot = [x for x in items if x["is_bestseller"] or x["badge"]]
-    shops = Counter(x["shop_name"] for x in items if x["shop_name"])
+    best = [x for x in items if x["is_bestseller"]]
+    badges = Counter(x["badge"] for x in items if x["badge"])
     return {
         "keyword": keyword,
         "results": page["total_results"],
         "organic": len(items),
-        "hot": len(hot),
-        "hot_share": len(hot) / max(len(items), 1),
+        "best": len(best),
+        "best_share": len(best) / max(len(items), 1),
+        "badge": badges.most_common(1)[0] if badges else ("-", 0),
         "median": median(prices) if prices else 0,
         "on_sale": sum(1 for x in items if x["discount_percent"]) / max(len(items), 1),
-        "top_shop": shops.most_common(1)[0] if shops else ("-", 0),
     }
 ```
 
 ## 4. Rank the keywords
 
-Keywords are sorted by the share of organic listings that are hot (Bestseller or an Etsy badge). A high share with fewer total results is a niche worth a closer look.
+Keywords are sorted by the share of organic listings with a Bestseller flag. A high share with fewer total results is a niche worth a closer look. Badges such as Popular now are common, so they are shown but not used for the ranking.
 
 ```python
 def main(keywords):
-    rows = sorted((score(k) for k in keywords), key=lambda r: r["hot_share"], reverse=True)
-    print("keyword".ljust(26) + "results".rjust(9) + "  hot  share   median  on sale  top shop")
+    rows = sorted((score(k) for k in keywords), key=lambda r: r["best_share"], reverse=True)
+    print("keyword".ljust(20) + "results".rjust(10) + "  organic  bestseller   median  on sale  top badge")
     for r in rows:
-        shop, n = r["top_shop"]
-        print(r["keyword"][:25].ljust(26) + f"{r['results']:9,}" + f"{r['hot']:5}"
-              + f"{r['hot_share']:7.0%}" + f"{r['median']:9.2f}" + f"{r['on_sale']:9.0%}  {shop} ({n})")
-    print("hot = organic listings marked Bestseller or with an Etsy badge such as Popular now")
+        badge, n = r["badge"]
+        print(r["keyword"][:19].ljust(20) + f"{r['results']:10,}" + f"{r['organic']:9}"
+              + f"{r['best']:6} ({r['best_share']:4.0%})" + f"{r['median']:9.2f}" + f"{r['on_sale']:9.0%}  {badge} ({n})")
 
 
 if __name__ == "__main__":
@@ -102,10 +101,13 @@ if __name__ == "__main__":
 python etsy_niche_finder.py "dog bandana" "personalized mug" "crochet pattern"
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+keyword                results  organic  bestseller   median  on sale  top badge
+dog bandana            113,185       12     3 ( 25%)    11.89      92%  Popular now (9)
+crochet pattern      1,158,929       42     2 (  5%)     4.65      76%  Popular now (41)
+personalized mug       465,866       35     1 (  3%)    13.95      91%  Popular now (32)
 ```
 
 The complete script is in [examples/etsy_niche_finder.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_niche_finder.py).

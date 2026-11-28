@@ -30,7 +30,7 @@ def teardown(domain):
     s = get(f"/stores/{domain}")["data"]
     print(f"{s['store_name']} ({s['domain']})  status: {s['status']}")
     print(f"  niche:     {s['industry']} / {s['niche']}  country {s['country']}  since {s['created_at']}")
-    print(f"  theme:     {s['theme']} {s['theme_version'] or ''} ({s['theme_pricing']})")
+    print(f"  theme:     {s['theme']} {s['theme_version'] or ''} ({s['theme_pricing'] or 'pricing unknown'})")
     print(f"  revenue:   {s['revenue']}  search traffic {s['search_traffic']} ({s['search_traffic_month']})")
     print(f"  scores:    store {s['store_score']}  SEO {s['seo_score']}")
     print(f"  pixels:    {', '.join(s['ad_pixels'] or []) or 'none'}")
@@ -41,6 +41,6 @@ def teardown(domain):
 
 
 if __name__ == "__main__":
-    for domain in sys.argv[1:] or ["arka.com", "gymshark.com"]:
+    for domain in sys.argv[1:] or ["arka.com", "walkerrose.com"]:
         teardown(domain)
         print()

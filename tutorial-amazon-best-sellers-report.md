@@ -80,7 +80,7 @@ def main(category, list_type="bestsellers"):
     print("\nwell ranked with the fewest ratings (easier to compete with):")
     for i in newcomers:
         print(f"  #{i['rank']:3}  {i['total_ratings']:7,} ratings  {i['rating']}*  "
-              f"{i['price']} {i['currency']}  {(i['title'] or '')[:55]}")
+              f"{i['price'] or 0:.2f} {i['currency']}  {(i['title'] or '')[:55]}")
     print("\nsubcategories to drill into: " + ", ".join(s["name"] for s in data["subcategories"][:8]))
 
 
@@ -94,10 +94,20 @@ if __name__ == "__main__":
 python amazon_best_sellers_report.py kitchen
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+Best Sellers in Kitchen & Dining: 50 products
+median price 24.36  median ratings count 20,308
+
+well ranked with the fewest ratings (easier to compete with):
+  # 36      158 ratings  4.4*  99.99 USD  Cuisinart Air Fryer Toaster Oven Combo, Countertop, 7-i
+  # 42    1,860 ratings  4.2*  19.99 USD  HydroJug Everyday Tumbler 14 oz, Ceramic-Lined Straw Cu
+  # 41    2,236 ratings  4.2*  79.99 USD  CHEF iQ Sense | Smart Wireless Meat Thermometer | 2 Ult
+  # 34    2,617 ratings  4.5*  22.50 USD  STANLEY Everyday Camp Mug, 24 oz, Hammertone Green | In
+  # 16    3,157 ratings  4.6*  22.20 USD  YETI Rambler 16 oz Travel Bottle - Stainless Steel, Riv
+
+subcategories to drill into: Bakeware, Bar Tools & Drinkware, Coffee, Tea & Espresso Appliances, Cookware, Dining & Entertaining, Glassware & Drinkware, Home Brewing & Wine Making, Kitchen & Table Linens
 ```
 
 The complete script is in [examples/amazon_best_sellers_report.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_best_sellers_report.py).

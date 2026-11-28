@@ -102,10 +102,21 @@ if __name__ == "__main__":
 python etsy_shop_competitor_analysis.py AbbyLimworkshop PotterybyTeresa
 ```
 
-Real output from a run on OUTPUT_PENDING:
+Real output from a run on 2026-11-28:
 
 ```text
-OUTPUT_PENDING
+shop           AbbyLimworkshop       PotterybyTeresa       
+location       Malaysia              Parma Heights, Ohio   
+since          2025                  2019                  
+sales          8978                  4803                  
+sales_per_year 8978                  686                   
+rating         4.8                   5                     
+reviews        936                   2632                  
+admirers       3130                  1963                  
+active         222                   84                    
+median_price   32.82                 40.0                  
+on_sale        36/36                 1/36                  
+bestsellers    0                     0
 ```
 
 The complete script is in [examples/etsy_shop_competitor_analysis.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_shop_competitor_analysis.py).
