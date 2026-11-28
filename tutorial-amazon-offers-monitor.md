@@ -6,7 +6,7 @@ image: /assets/amazon-data-api.png
 
 # Monitor Amazon sellers and the Buy Box in Python
 
-In this tutorial you will build a script for brands and resellers that lists every seller offering a product: price, seller rating, whether Amazon sells or fulfils it, Prime, and which offer holds the Buy Box. It ends with the lowest and highest price and the spread. It uses the [Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) and about 40 lines of Python.
+In this tutorial you will build a script for brands and resellers that lists every seller offering a product. For each offer it shows the price, seller rating, whether Amazon sells or fulfils it, Prime, and which offer holds the Buy Box. It ends with the lowest and highest price and the spread. It uses the [Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) and about 40 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

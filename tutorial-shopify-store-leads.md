@@ -6,7 +6,7 @@ image: /assets/shopify-stores-api.png
 
 # Build a Shopify store leads list in Python
 
-In this tutorial you will build a lead list for an agency, app developer or B2B seller: live US apparel stores that use Klaviyo and make an estimated 25k to 100k a month, saved to CSV with domain, niche, revenue band, search traffic, theme and app count. It uses the [Shopify Stores API](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) and about 50 lines of Python.
+In this tutorial you will build a lead list for an agency, app developer or B2B seller. The leads are live US apparel stores that use Klaviyo and make an estimated 25k to 100k a month. The script saves them to CSV with domain, niche, revenue band, search traffic, theme and app count. It uses the [Shopify Stores API](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) and about 50 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

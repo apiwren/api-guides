@@ -6,7 +6,7 @@ image: /assets/ebay-data-api.png
 
 # Look up eBay prices by ISBN, UPC or EAN in Python
 
-In this tutorial you will build a barcode lookup for book and media resellers. For each ISBN, UPC or EAN it finds the eBay listings for that product and prints the number of listings, the cheapest price with shipping and its condition, and the median price, then saves everything to a CSV. It uses the [eBay Data API](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) and about 45 lines of Python.
+In this tutorial you will build a barcode lookup for book and media resellers. For each ISBN, UPC or EAN it finds the eBay listings for that product. It prints the number of listings, the cheapest price with shipping and its condition, and the median price, then saves everything to a CSV. It uses the [eBay Data API](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) and about 45 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

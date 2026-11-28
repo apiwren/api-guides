@@ -6,7 +6,7 @@ image: /assets/amazon-data-api.png
 
 # Find product opportunities in Amazon Best Sellers with Python
 
-In this tutorial you will build a product research script. It reads an Amazon Best Sellers list for a category, prints the median price and ratings count, and lists the ranked products with the fewest ratings: products that sell without a wall of reviews, which a new seller can compete with. It uses the [Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) and about 40 lines of Python.
+In this tutorial you will build a product research script. It reads an Amazon Best Sellers list for a category and prints the median price and ratings count. Then it lists the ranked products with the fewest ratings: products that sell without a wall of reviews, so a new seller can compete with them. It uses the [Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) and about 40 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 
@@ -55,7 +55,7 @@ def get(path, **params):
 
 ## 3. Read a best-seller list
 
-`/best-sellers` takes a `category` slug as in Amazon's best-seller URLs (for example `kitchen` or `electronics`, optionally with a node ID such as `electronics/172541`), a `type` (`bestsellers`, `new-releases`, `movers-and-shakers`, `most-wished-for`, `gift-ideas`) and a `country`. It returns ranked `items` with price, rating and `total_ratings`, plus `subcategories`.
+`/best-sellers` takes a `category`, a `type` and a `country`. The category is the slug from Amazon's best-seller URLs, for example `kitchen` or `electronics`, optionally with a node ID such as `electronics/172541`. The type is one of `bestsellers`, `new-releases`, `movers-and-shakers`, `most-wished-for` and `gift-ideas`. It returns ranked `items` with price, rating and `total_ratings`, plus `subcategories`.
 
 ```python
 def best_sellers(category, list_type="bestsellers", country="US"):

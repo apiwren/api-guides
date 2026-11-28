@@ -6,7 +6,7 @@ image: /assets/etsy-data-api.png
 
 # Build an Etsy price and favorites tracker in Python
 
-In this tutorial you will build a script that reads a list of Etsy listings, saves their price, stock, favorites and review count, and on the next run prints what changed: price drops and rises, new favorites, new reviews and units sold out of stock. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 60 lines of Python.
+In this tutorial you will build a script that reads a list of Etsy listings and saves their price, stock, favorites and review count. On the next run it prints what changed: price drops and rises, new favorites, new reviews and units sold out of stock. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 60 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 
@@ -122,7 +122,7 @@ Real output from a run on 2026-11-28:
     first run: baseline saved
 ```
 
-The first run saves a baseline. Run it again later, for example from cron, and each listing gets a line with what changed: a DROP or RISE with the old and new price, and the change in favorites, reviews and stock.
+The first run saves a baseline. Run it again later, for example from cron, and each listing gets a line with what changed. That line shows a DROP or RISE with the old and new price, and the change in favorites, reviews and stock.
 
 The complete script is in [examples/etsy_price_tracker.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_price_tracker.py).
 

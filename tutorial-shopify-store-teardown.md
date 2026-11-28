@@ -6,7 +6,7 @@ image: /assets/shopify-stores-api.png
 
 # Tear down a competitor Shopify store in Python
 
-In this tutorial you will build a script that takes the domain of a Shopify store and prints a teardown: niche, theme, installed apps, ad pixels, estimated revenue band, search traffic estimate, store and SEO scores, Shopify Plus signals and SEO notes. It uses the [Shopify Stores API](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) and about 40 lines of Python.
+In this tutorial you will build a script that takes the domain of a Shopify store and prints a teardown. It covers niche, theme, installed apps, ad pixels, and estimates of revenue band and search traffic. It also prints store and SEO scores, Shopify Plus signals and SEO notes. It uses the [Shopify Stores API](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) and about 40 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

@@ -6,7 +6,7 @@ image: /assets/yahoo-finance-turbo.png
 
 # Build a dividend stock screener in Python
 
-In this tutorial you will build a dividend screener. It reads 20 stocks in one request and keeps those with a dividend yield of at least 2.5% and a payout ratio of at most 80%, then prints yield, payout ratio, P/E, price and the ex-dividend date. It uses [Yahoo Finance Turbo](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) and about 50 lines of Python. Not investment advice.
+In this tutorial you will build a dividend screener. It reads 20 stocks in one request and keeps those with a dividend yield of at least 2.5% and a payout ratio of at most 80%. For each one it prints yield, payout ratio, P/E, price and the ex-dividend date. It uses [Yahoo Finance Turbo](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) and about 50 lines of Python. Not investment advice.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

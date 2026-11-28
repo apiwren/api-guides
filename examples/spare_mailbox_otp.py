@@ -30,7 +30,7 @@ def new_address():
     return get("/emails/generate")["email"]
 
 
-def wait_for_codes(address, timeout=300, every=5):
+def wait_for_codes(address, timeout=120, every=15):
     """Poll the inbox until messages with an OTP or magic link arrive."""
     for _ in range(timeout // every):
         found = [m for m in get("/emails/inbox", email=address) if m["otp"] or m["magicLink"]]

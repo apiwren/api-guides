@@ -6,7 +6,7 @@ image: /assets/etsy-data-api.png
 
 # Find trending Etsy niches with Python
 
-In this tutorial you will build a niche finder for Etsy sellers. For each keyword it reads a full Etsy search page and reports how many results compete for it, how many organic listings Etsy marks as Bestseller, the median price, how many are on sale and the most common Etsy badge. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 50 lines of Python.
+In this tutorial you will build a niche finder for Etsy sellers. For each keyword it reads a full Etsy search page and reports how many results compete for it. It also counts the organic listings Etsy marks as Bestseller and those on sale, and gives the median price and the most common Etsy badge. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 50 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

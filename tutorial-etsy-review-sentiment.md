@@ -6,7 +6,7 @@ image: /assets/etsy-data-api.png
 
 # Summarize Etsy shop reviews and sentiment in Python
 
-In this tutorial you will build a script that reads a shop's most recent reviews and prints a summary: the star mix, a simple positive, neutral and negative count, the themes buyers mention (shipping, packaging, quality, gifts, service), how often the seller replied, and the negative reviews to read first. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 65 lines of Python, with no machine learning library.
+In this tutorial you will build a script that reads a shop's most recent reviews and prints a summary. It shows the star mix, a simple positive, neutral and negative count, and the themes buyers mention (shipping, packaging, quality, gifts, service). It also shows how often the seller replied and which negative reviews to read first. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 65 lines of Python, with no machine learning library.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

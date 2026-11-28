@@ -54,14 +54,14 @@ def get(path, **params):
 
 ## 3. Create an address and wait for the code
 
-`/emails/generate` returns a new address. `/emails/inbox` lists its messages newest first, and each entry already has `otp` and `magicLink` fields. We poll every 5 seconds for up to 5 minutes and return every message that carries a code or link.
+`/emails/generate` returns a new address. `/emails/inbox` lists its messages newest first, and each entry already has `otp` and `magicLink` fields. We poll every 15 seconds for up to 2 minutes and return every message that carries a code or link. That caps a run at 8 polls, which matters on a plan of 20 requests a month.
 
 ```python
 def new_address():
     return get("/emails/generate")["email"]
 
 
-def wait_for_codes(address, timeout=300, every=5):
+def wait_for_codes(address, timeout=120, every=15):
     """Poll the inbox until messages with an OTP or magic link arrive."""
     for _ in range(timeout // every):
         found = [m for m in get("/emails/inbox", email=address) if m["otp"] or m["magicLink"]]
@@ -119,7 +119,8 @@ The complete script is in [examples/spare_mailbox_otp.py](https://github.com/api
 ## Tips
 
 - Pass an existing address as the first argument to read its inbox again.
-- Each poll is one request; on the free plan poll every 10 to 15 seconds.
+- A run costs one request to create the address, one per poll and one to read the message. That is 10 at most with these defaults, or 3 when the first poll finds the email. The free plan covers at least two runs a month.
+- If you lower `every`, lower `timeout` with it so a slow email cannot use up the month in one run.
 - Use a new address per test run so old messages never match.
 
 ## Next steps

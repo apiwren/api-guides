@@ -35,7 +35,7 @@ def inbox():
     return os.environ.get("INBOX_ADDRESS") or get("/emails/generate")["email"]
 
 
-def wait_for_message(address, subject_pattern, timeout=120, every=3):
+def wait_for_message(address, subject_pattern, timeout=120, every=15):
     for _ in range(timeout // every):
         for msg in get("/emails/inbox", email=address):
             if re.search(subject_pattern, msg["subject"] or "", re.I):

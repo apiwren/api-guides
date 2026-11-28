@@ -6,7 +6,7 @@ image: /assets/yahoo-finance-turbo.png
 
 # Build a stock portfolio tracker in Python
 
-In this tutorial you will build a portfolio tracker that reads live quotes for all your holdings in one request and prints each position's value, today's change and profit against your average cost, plus portfolio totals. It uses [Yahoo Finance Turbo](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) and about 40 lines of Python. Not investment advice.
+In this tutorial you will build a portfolio tracker that reads live quotes for all your holdings in one request. It prints each position's value, today's change and profit against your average cost, plus portfolio totals. It uses [Yahoo Finance Turbo](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) and about 40 lines of Python. Not investment advice.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

@@ -6,7 +6,7 @@ image: /assets/ebay-data-api.png
 
 # Analyze an eBay competitor seller in Python
 
-In this tutorial you will build a script that profiles an eBay seller: feedback score, percent positive, detailed seller ratings, how many listings they run, their median price, and their best-selling listings ranked by units sold with a gross sales estimate. It uses the [eBay Data API](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) and about 45 lines of Python.
+In this tutorial you will build a script that profiles an eBay seller: feedback score, percent positive, detailed seller ratings, how many listings they run and their median price. It also ranks their best-selling listings by units sold, with a gross sales estimate. It uses the [eBay Data API](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) and about 45 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

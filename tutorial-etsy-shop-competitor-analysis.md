@@ -6,7 +6,7 @@ image: /assets/etsy-data-api.png
 
 # Compare Etsy competitor shops in Python
 
-In this tutorial you will build a script that takes a few Etsy shop names and prints a side-by-side table: total sales, sales per year since the shop opened, rating, reviews, admirers, active listings, the median price of its listings, how many are on sale and how many carry a Bestseller badge. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 50 lines of Python.
+In this tutorial you will build a script that takes a few Etsy shop names and prints them side by side. The table shows total sales, sales per year since the shop opened, rating, reviews, admirers and active listings. It also shows the median listing price, how many listings are on sale and how many carry a Bestseller badge. It uses the [Etsy Data API](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) and about 50 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

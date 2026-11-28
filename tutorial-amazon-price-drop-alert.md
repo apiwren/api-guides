@@ -6,7 +6,7 @@ image: /assets/amazon-data-api.png
 
 # Build an Amazon price-drop alert in Python
 
-In this tutorial you will build a price watcher for Amazon. You list ASINs with a marketplace and a target price; each run reads the current price, saves it, and flags a DROP when the price fell since the last run or TARGET when it is at or below your target. It uses the [Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) and about 55 lines of Python.
+In this tutorial you will build a price watcher for Amazon. You list ASINs with a marketplace and a target price. Each run reads the current price and saves it. It flags a DROP when the price fell since the last run, and TARGET when it is at or below your target. It uses the [Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) and about 55 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

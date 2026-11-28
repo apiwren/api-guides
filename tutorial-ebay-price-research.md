@@ -6,7 +6,7 @@ image: /assets/ebay-data-api.png
 
 # Research eBay prices for new and used items in Python
 
-In this tutorial you will build a price research script for resellers. For a search term it reads Buy It Now listings in new and used condition and prints the price range with shipping (low, quartiles, median, high), the units already sold on those listings, and the listing that sold the most. It uses the [eBay Data API](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) and about 50 lines of Python.
+In this tutorial you will build a price research script for resellers. For a search term it reads Buy It Now listings in new and used condition. It prints the price range with shipping (low, quartiles, median, high), the units already sold on those listings, and the listing that sold the most. It uses the [eBay Data API](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) and about 50 lines of Python.
 
 **What you need:** Python 3.8+, `pip install requests`, and a free RapidAPI key.
 

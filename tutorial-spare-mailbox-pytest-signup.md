@@ -57,7 +57,7 @@ def get(path, **params):
 
 ## 3. A fresh inbox per test
 
-A pytest fixture creates an address with `/emails/generate`, so tests never read each other's mail. A helper polls `/emails/inbox` until a message whose subject matches arrives.
+A pytest fixture creates an address with `/emails/generate`, so tests never read each other's mail. A helper polls `/emails/inbox` every 15 seconds, for up to 2 minutes, until a message whose subject matches arrives.
 
 ```python
 @pytest.fixture
@@ -66,7 +66,7 @@ def inbox():
     return os.environ.get("INBOX_ADDRESS") or get("/emails/generate")["email"]
 
 
-def wait_for_message(address, subject_pattern, timeout=120, every=3):
+def wait_for_message(address, subject_pattern, timeout=120, every=15):
     for _ in range(timeout // every):
         for msg in get("/emails/inbox", email=address):
             if re.search(subject_pattern, msg["subject"] or "", re.I):
@@ -134,7 +134,8 @@ The complete script is in [examples/test_signup_email.py](https://github.com/api
 
 - Run tests in parallel safely: each test has its own address.
 - Set `INBOX_ADDRESS` to reuse one address while you debug.
-- In CI, store `RAPIDAPI_KEY` as a secret and keep the poll interval at 3 seconds or more.
+- In CI, store `RAPIDAPI_KEY` as a secret.
+- A test costs one request for the address and one per poll: 9 at most with these defaults. On the free plan of 20 requests a month, run it on demand rather than on every push, or move to a paid plan.
 
 ## Next steps
 
