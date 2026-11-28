@@ -12,7 +12,7 @@ In this tutorial you will build a portfolio tracker that reads live quotes for a
 
 ## 1. Subscribe to the free plan
 
-1. Open the [Yahoo Finance Turbo on RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) and subscribe to the free **Basic** plan (500 requests a month).
+1. Open the [Yahoo Finance Turbo on RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) and subscribe to the free **Basic** plan (20 requests a month).
 2. Copy your `X-RapidAPI-Key` and export it:
 
 ```bash

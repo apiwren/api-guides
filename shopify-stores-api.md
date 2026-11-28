@@ -35,7 +35,7 @@ On the Basic and Pro plans the contact endpoints return a masked sample of up to
 
 ## Quick start
 
-1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) (50 requests a month).
+1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) (20 requests a month).
 2. Copy your `X-RapidAPI-Key`.
 3. Make your first request:
 

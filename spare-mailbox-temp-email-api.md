@@ -33,7 +33,7 @@ Create a random address, point your signup or login flow at it, and read the inb
 
 ## Quick start
 
-1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api) (50 requests a month).
+1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api) (20 requests a month).
 2. Copy your `X-RapidAPI-Key`.
 3. Create an address:
 

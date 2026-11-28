@@ -40,7 +40,7 @@ Marketplaces: US, CA, MX, BR, GB, DE, FR, ES, IT, NL, BE, SE, PL, TR, AE, SA, EG
 
 ## Quick start
 
-1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) (100 requests a month).
+1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) (20 requests a month).
 2. Copy your `X-RapidAPI-Key`.
 3. Make your first request:
 

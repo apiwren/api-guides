@@ -1,6 +1,6 @@
 ---
 title: Yahoo Finance Turbo API for quotes, charts and screeners
-description: Yahoo Finance data API with real-time quotes, charts, fundamentals, options, screeners and earnings as JSON. Free plan of 500 requests on RapidAPI.
+description: Yahoo Finance data API with real-time quotes, charts, fundamentals, options, screeners and earnings as JSON. Free plan of 20 requests a month on RapidAPI.
 image: /assets/yahoo-finance-turbo.png
 ---
 
@@ -35,7 +35,7 @@ The endpoints use the same paths and response shapes as existing YH Finance clie
 
 ## Quick start
 
-1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) (500 requests a month).
+1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo) (20 requests a month).
 2. Copy your `X-RapidAPI-Key`.
 3. Make your first request:
 

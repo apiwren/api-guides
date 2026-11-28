@@ -36,7 +36,7 @@ Sites: US, GB, DE, FR, IT, ES, CA, AU, AT, BE, CH, PL, HK, MY. Pass `country`.
 
 ## Quick start
 
-1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) (50 requests a month).
+1. Subscribe to the free **Basic** plan on [RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) (20 requests a month).
 2. Copy your `X-RapidAPI-Key`.
 3. Make your first request:
 

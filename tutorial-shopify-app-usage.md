@@ -12,7 +12,7 @@ In this tutorial you will build a market research script for Shopify app develop
 
 ## 1. Subscribe to the free plan
 
-1. Open the [Shopify Stores API on RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) and subscribe to the free **Basic** plan (50 requests a month).
+1. Open the [Shopify Stores API on RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) and subscribe to the free **Basic** plan (20 requests a month).
 2. Copy your `X-RapidAPI-Key` and export it:
 
 ```bash

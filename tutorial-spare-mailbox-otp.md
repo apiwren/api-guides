@@ -12,7 +12,7 @@ In this tutorial you will build a script that creates a disposable email address
 
 ## 1. Subscribe to the free plan
 
-1. Open the [Spare Mailbox Temp Email API on RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api) and subscribe to the free **Basic** plan (50 requests a month).
+1. Open the [Spare Mailbox Temp Email API on RapidAPI](https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api) and subscribe to the free **Basic** plan (20 requests a month).
 2. Copy your `X-RapidAPI-Key` and export it:
 
 ```bash
