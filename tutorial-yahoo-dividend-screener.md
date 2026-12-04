@@ -120,7 +120,7 @@ HD      2.57%     65%    25.1   362.15  2026-12-03   Home Depot, Inc. (The)
 PG      2.52%     65%    26.0   172.86  2026-10-23   Procter & Gamble Company (Th
 ```
 
-The complete script is in [examples/yahoo_dividend_screener.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_dividend_screener.py).
+The complete script is in [examples/yahoo_dividend_screener.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_dividend_screener.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/831fcbf00034afda82cf8b4d6edf28c7) you can fork or embed.
 
 ## Tips
 

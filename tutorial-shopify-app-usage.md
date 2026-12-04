@@ -120,7 +120,7 @@ Hulk Bundles Quantity Breaks                        3%          1,197
 Globo Product Options, Variant                      3%         20,986
 ```
 
-The complete script is in [examples/shopify_app_usage.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_app_usage.py).
+The complete script is in [examples/shopify_app_usage.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_app_usage.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/7e0c16663ae9903d1ad24cf85a2e679d) you can fork or embed.
 
 ## Tips
 

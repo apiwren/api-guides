@@ -124,7 +124,7 @@ Real output from a run on 2026-11-28:
 
 The first run saves a baseline. Run it again later, for example from cron, and each listing gets a line with what changed. That line shows a DROP or RISE with the old and new price, and the change in favorites, reviews and stock.
 
-The complete script is in [examples/etsy_price_tracker.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_price_tracker.py).
+The complete script is in [examples/etsy_price_tracker.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_price_tracker.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/88e4c26031cec145475331c4cb66d45b) you can fork or embed.
 
 ## Tips
 

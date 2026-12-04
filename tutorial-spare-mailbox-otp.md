@@ -114,7 +114,7 @@ full text of the oldest one: 'Your verification code is 482913\n\n'
 
 For this run we passed an address created earlier and sent it two test emails, one with a code and one with a link: `python spare_mailbox_otp.py colin.ivanov58@lunaria.art`.
 
-The complete script is in [examples/spare_mailbox_otp.py](https://github.com/apiwren/api-guides/blob/main/examples/spare_mailbox_otp.py).
+The complete script is in [examples/spare_mailbox_otp.py](https://github.com/apiwren/api-guides/blob/main/examples/spare_mailbox_otp.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/74dab9414ace47be17cd5f7b98eff32b) you can fork or embed.
 
 ## Tips
 

@@ -103,7 +103,7 @@ B07C4ZNYHP (US): 3 new offers
 lowest 58.40, highest 69.90, spread 11.50
 ```
 
-The complete script is in [examples/amazon_offers_monitor.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_offers_monitor.py).
+The complete script is in [examples/amazon_offers_monitor.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_offers_monitor.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/3af9815d26c4ebdff24efb48f8d3f970) you can fork or embed.
 
 ## Tips
 

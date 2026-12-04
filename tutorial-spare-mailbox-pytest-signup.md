@@ -128,7 +128,7 @@ colin.ivanov58@lunaria.art got 'Verify your email': otp=482913 link=None
 
 For this run there was no app to sign up to, so `SIGNUP_URL` was unset, `INBOX_ADDRESS` pointed at an address created earlier, and a verification email was sent to it by hand. Only the `rootdir` path is shortened in the output.
 
-The complete script is in [examples/test_signup_email.py](https://github.com/apiwren/api-guides/blob/main/examples/test_signup_email.py).
+The complete script is in [examples/test_signup_email.py](https://github.com/apiwren/api-guides/blob/main/examples/test_signup_email.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/ccc8ea33ff040c1f7e8ae949b4a149b6) you can fork or embed.
 
 ## Tips
 

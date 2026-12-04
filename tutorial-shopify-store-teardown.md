@@ -111,7 +111,7 @@ Walker Rose Boutique (walkerrose.com)  status: alive
   SEO notes: Homepage is missing 2 Open Graph tags (og_title, og_description) (-3)
 ```
 
-The complete script is in [examples/shopify_store_teardown.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_store_teardown.py).
+The complete script is in [examples/shopify_store_teardown.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_store_teardown.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/8f2c4869436526d5e7cd984b743f672c) you can fork or embed.
 
 ## Tips
 

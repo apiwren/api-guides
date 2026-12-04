@@ -106,7 +106,7 @@ Real output from a run on 2026-11-28:
 saved ebay_barcodes.csv
 ```
 
-The complete script is in [examples/ebay_barcode_lookup.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_barcode_lookup.py).
+The complete script is in [examples/ebay_barcode_lookup.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_barcode_lookup.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/32f5d3d85da0127b6f09cba23ac03ab5) you can fork or embed.
 
 ## Tips
 

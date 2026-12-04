@@ -137,7 +137,7 @@ seller replied to 0 reviews
   2* 2026-11-09: Is it beautiful? Yes! Is it practical? Absolutely not. I appreciate the work it took, and its pretty to look a
 ```
 
-The complete script is in [examples/etsy_review_sentiment.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_review_sentiment.py).
+The complete script is in [examples/etsy_review_sentiment.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_review_sentiment.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/ab9c18dd634cda64f20b78611f49c5e6) you can fork or embed.
 
 ## Tips
 

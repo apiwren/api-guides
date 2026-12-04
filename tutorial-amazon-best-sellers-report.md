@@ -110,7 +110,7 @@ well ranked with the fewest ratings (easier to compete with):
 subcategories to drill into: Bakeware, Bar Tools & Drinkware, Coffee, Tea & Espresso Appliances, Cookware, Dining & Entertaining, Glassware & Drinkware, Home Brewing & Wine Making, Kitchen & Table Linens
 ```
 
-The complete script is in [examples/amazon_best_sellers_report.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_best_sellers_report.py).
+The complete script is in [examples/amazon_best_sellers_report.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_best_sellers_report.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/4841193b5aeb4c3290f428ac33f39399) you can fork or embed.
 
 ## Tips
 

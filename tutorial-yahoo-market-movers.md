@@ -122,7 +122,7 @@ Most active
   GRAB        2.87   +1.06%  vol    66,911,411  Grab Holdings Limited
 ```
 
-The complete script is in [examples/yahoo_market_movers.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_market_movers.py).
+The complete script is in [examples/yahoo_market_movers.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_market_movers.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/64bac581c5af9adf3e8a46e58a61da0a) you can fork or embed.
 
 ## Tips
 

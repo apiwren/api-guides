@@ -119,7 +119,7 @@ on_sale        36/36                 1/36
 bestsellers    0                     0
 ```
 
-The complete script is in [examples/etsy_shop_competitor_analysis.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_shop_competitor_analysis.py).
+The complete script is in [examples/etsy_shop_competitor_analysis.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_shop_competitor_analysis.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/7fab257c0453ba3e7e152d66baf01bc3) you can fork or embed.
 
 ## Tips
 

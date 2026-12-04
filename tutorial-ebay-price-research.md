@@ -121,7 +121,7 @@ USED: 4,300 listings on eBay, 45 sampled
 
 These are asking prices of live listings. `quantity_sold` counts units sold on each listing, which shows which price points actually move.
 
-The complete script is in [examples/ebay_price_research.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_price_research.py).
+The complete script is in [examples/ebay_price_research.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_price_research.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/8dca79b09fe3f67dc3d7f616e1671b8f) you can fork or embed.
 
 ## Tips
 

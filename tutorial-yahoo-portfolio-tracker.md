@@ -107,7 +107,7 @@ VOO            4    669.79     2,679        +44    +1,039 (+63%)
 TOTAL                         14,661       +106    +7,331 (+100%)
 ```
 
-The complete script is in [examples/yahoo_portfolio_tracker.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_portfolio_tracker.py).
+The complete script is in [examples/yahoo_portfolio_tracker.py](https://github.com/apiwren/api-guides/blob/main/examples/yahoo_portfolio_tracker.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/1c5e06b29aaeb814af78d260c3ea3a63) you can fork or embed.
 
 ## Tips
 

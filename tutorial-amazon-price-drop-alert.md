@@ -117,7 +117,7 @@ B0BSHF7WHW  unavailable (Currently unavailable.)  Apple 2023 MacBook Pro Laptop 
 B07DC5PPFV      6.63 GBP  no alert  Anker USB C Charger Cable, 2-Pack 6 ft (1.8 m) USB
 ```
 
-The complete script is in [examples/amazon_price_drop_alert.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_price_drop_alert.py).
+The complete script is in [examples/amazon_price_drop_alert.py](https://github.com/apiwren/api-guides/blob/main/examples/amazon_price_drop_alert.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/0a0fd8ad23c225c74fbd3ab5f97f262c) you can fork or embed.
 
 ## Tips
 

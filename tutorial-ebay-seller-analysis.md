@@ -113,7 +113,7 @@ best sellers (units sold on the listing, price x units = gross):
    1,091 sold     55.96  gross      61,052  NOCO GENIUS5 6V/12V 5A Smart Battery Charger, Tric
 ```
 
-The complete script is in [examples/ebay_seller_analysis.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_seller_analysis.py).
+The complete script is in [examples/ebay_seller_analysis.py](https://github.com/apiwren/api-guides/blob/main/examples/ebay_seller_analysis.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/5dcaf6a7f65fdf7dc3042c558e8e1ab3) you can fork or embed.
 
 ## Tips
 

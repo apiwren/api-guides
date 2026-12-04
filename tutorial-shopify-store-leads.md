@@ -125,7 +125,7 @@ contacts endpoint: 3 records, sample=True
   equineexchangestore.com: o***@equineexchangestore.com
 ```
 
-The complete script is in [examples/shopify_store_leads.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_store_leads.py).
+The complete script is in [examples/shopify_store_leads.py](https://github.com/apiwren/api-guides/blob/main/examples/shopify_store_leads.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/ff39f06fb209b8e9542502c358ee806c) you can fork or embed.
 
 ## Tips
 

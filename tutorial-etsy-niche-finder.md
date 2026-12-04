@@ -110,7 +110,7 @@ crochet pattern      1,158,929       42     2 (  5%)     4.65      76%  Popular 
 personalized mug       465,866       35     1 (  3%)    13.95      91%  Popular now (32)
 ```
 
-The complete script is in [examples/etsy_niche_finder.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_niche_finder.py).
+The complete script is in [examples/etsy_niche_finder.py](https://github.com/apiwren/api-guides/blob/main/examples/etsy_niche_finder.py). It is also a [GitHub Gist](https://gist.github.com/terrelllouis056-gi/0a3489fd998a564dc2e214034a02094d) you can fork or embed.
 
 ## Tips
 
